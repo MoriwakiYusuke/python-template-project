@@ -1,0 +1,2054 @@
+{
+  "files": [],
+  "packages": [
+    {
+      "name": "grep",
+      "SPDXID": "SPDXRef-Package-982C4C37206BBB0BD70B674733130A63A60018275F2609A28E182C1A828677E5",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-3, GPL-3+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.11-4",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/grep@3.11-4"
+        }
+      ],
+      "supplier": "Organization: Anibal Monsalve Salazar <anibal@debian.org>"
+    },
+    {
+      "name": "debian-archive-keyring",
+      "SPDXID": "SPDXRef-Package-8D6F4F9B75DD9A8FBD8A26A16ED2A40FD9E5867658FC9DEDD7CE3ECE0FA2B46F",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2025.1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/debian-archive-keyring@2025.1"
+        }
+      ],
+      "supplier": "Organization: Debian Release Team <packages@release.debian.org>"
+    },
+    {
+      "name": "libacl1",
+      "SPDXID": "SPDXRef-Package-B16AAF07B7E57F970A1BABFEB3880E649ED55E9469FADAE6F2B00F664D836B0F",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, LGPL-2+, LGPL-2.1",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.3.2-2+b1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libacl1@2.3.2-2+b1"
+        }
+      ],
+      "supplier": "Organization: Guillem Jover <guillem@debian.org>"
+    },
+    {
+      "name": "libssl3t64",
+      "SPDXID": "SPDXRef-Package-D5C8F7F1095DD42F309085EAEC18855315EF45A028598177B3A4B6821E56A3A0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0, Artistic, GPL-1, GPL-1+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.5.4-1~deb13u2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libssl3t64@3.5.4-1~deb13u2"
+        }
+      ],
+      "supplier": "Organization: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>"
+    },
+    {
+      "name": "sed",
+      "SPDXID": "SPDXRef-Package-549B358588FB6A2DB909175287D9511C46536BFB6AF0F41F1CB78F2AE7820BB1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-4-clause-UC, BSL-1, GFDL-1.3, GFDL-NIV-1.3+, GPL-3, GPL-3+, ISC, X11, pcre",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "4.9-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/sed@4.9-2"
+        }
+      ],
+      "supplier": "Organization: Clint Adams <clint@debian.org>"
+    },
+    {
+      "name": "libcrypt1",
+      "SPDXID": "SPDXRef-Package-68A93350B780180BB4AFF135797DEE62E1A5EEF14D823EBDB628C317FDC41404",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:4.4.38-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libcrypt1@1:4.4.38-1"
+        }
+      ],
+      "supplier": "Organization: Marco d'Itri <md@linux.it>"
+    },
+    {
+      "name": "bsdutils",
+      "SPDXID": "SPDXRef-Package-0BC9586E3E906D48506CC536DDAB43F0CC6398E1B2C8495BE137F3F0C315AC26",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/bsdutils@1:2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "sysvinit-utils",
+      "SPDXID": "SPDXRef-Package-82687C0C0A2207CF9BA120B3D879046D3D418F592E4CCC58E7A348BED2723570",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2.0, GPL-2.0+, GPL-3, GPL-3.0, LGPL-2.1, LGPL-2.1+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.14-4",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/sysvinit-utils@3.14-4"
+        }
+      ],
+      "supplier": "Organization: Debian sysvinit maintainers <debian-init-diversity@chiark.greenend.org.uk>"
+    },
+    {
+      "name": "zlib1g",
+      "SPDXID": "SPDXRef-Package-EC3778DA16094E4B22C726DA4C7AA91B488CE118BB0220A5EE96F12DCB98322F",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Zlib",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:1.3.dfsg+really1.3.1-1+b1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/zlib1g@1:1.3.dfsg+really1.3.1-1+b1"
+        }
+      ],
+      "supplier": "Organization: Mark Brown <broonie@debian.org>"
+    },
+    {
+      "name": "gcc-14-base",
+      "SPDXID": "SPDXRef-Package-F2485CE1B48B9867EDEE128F6633247A3B51677DE9113F46654C5A39FA886A5D",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Artistic, GFDL-1.2, GPL, GPL-3, LGPL",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "14.2.0-19",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/gcc-14-base@14.2.0-19"
+        }
+      ],
+      "supplier": "Organization: Debian GCC Maintainers <debian-gcc@lists.debian.org>"
+    },
+    {
+      "name": "libbsd0",
+      "SPDXID": "SPDXRef-Package-00AAAEF9422A153D70383F2D11E02A03216F954F1DFA1F1396C6861384F53B44",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-2-clause-NetBSD, BSD-2-clause-author, BSD-2-clause-verbatim, BSD-3-clause, BSD-3-clause-John-Birrell, BSD-3-clause-Regents, BSD-3-clause-author, BSD-5-clause-Peter-Wemm, Beerware, Expat, ISC, ISC-Original, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "0.12.2-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libbsd0@0.12.2-2"
+        }
+      ],
+      "supplier": "Organization: Guillem Jover <guillem@debian.org>"
+    },
+    {
+      "name": "libc-bin",
+      "SPDXID": "SPDXRef-Package-1DA5C80F9C8AA74F4BA759164F1F5083BCE9727DB517E08C964EEF0287436877",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause-Berkeley, BSD-3-clause-Carnegie, BSD-3-clause-Oracle, BSD-3-clause-WIDE, BSD-like-Spencer, BSL-1.0, CORE-MATH, Carnegie, DEC, FSFAP, GPL-2, GPL-2+, GPL-2+-with-link-exception, GPL-3, GPL-3+, IBM, ISC, Inner-Net, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-2.1+-with-link-exception, LGPL-3, LGPL-3+, MIT-like-Lord, PCRE, SunPro, Unicode-DFS-2016, Univ-Coimbra, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-12+deb13u1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libc-bin@2.41-12+deb13u1"
+        }
+      ],
+      "supplier": "Organization: GNU Libc Maintainers <debian-glibc@lists.debian.org>"
+    },
+    {
+      "name": "tar",
+      "SPDXID": "SPDXRef-Package-07470996E9901ED588DF779AB84433295989A9F59C05BB204424AA5C974F7253",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, GPL-3, GPL-3+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.35+dfsg-3.1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/tar@1.35+dfsg-3.1"
+        }
+      ],
+      "supplier": "Organization: Janos Lenart <ocsi@debian.org>"
+    },
+    {
+      "name": "libpam0g",
+      "SPDXID": "SPDXRef-Package-B8AA0890E665C8EFCBD6492A3B735731AE7E9692B3E060A95C77044B31E20B77",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, BSD-tcp_wrappers, Beerware, GPL-1, GPL-2, GPL-2+, GPL-3, GPL-3+, LGPL-2, LGPL-2+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.7.0-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libpam0g@1.7.0-5"
+        }
+      ],
+      "supplier": "Organization: Sam Hartman <hartmans@debian.org>"
+    },
+    {
+      "name": "passwd",
+      "SPDXID": "SPDXRef-Package-9AE6D5E352E9352C3E0DF8EF65EDB67090254841EE12F334FDEE4229CC4A7376",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, GPL-1, GPL-2, GPL-2+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:4.17.4-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/passwd@1:4.17.4-2"
+        }
+      ],
+      "supplier": "Organization: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>"
+    },
+    {
+      "name": "libtinfo6",
+      "SPDXID": "SPDXRef-Package-260C1F81B194B7E3391AD91CE8A29A59E5023E84DE5380F337E9C31031CF8B86",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, MIT/X11, X11",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "6.5+20250216-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libtinfo6@6.5+20250216-2"
+        }
+      ],
+      "supplier": "Organization: Ncurses Maintainers <ncurses@packages.debian.org>"
+    },
+    {
+      "name": "libzstd1",
+      "SPDXID": "SPDXRef-Package-AA83FCCD785BCAED48456B073A69ABBABEAA8E79AA0F2FEBE7B6E5DB2472F7BD",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, Expat, GPL-2, zlib",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.5.7+dfsg-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libzstd1@1.5.7+dfsg-1"
+        }
+      ],
+      "supplier": "Organization: RPM packaging team <team+pkg-rpm@tracker.debian.org>"
+    },
+    {
+      "name": "tzdata",
+      "SPDXID": "SPDXRef-Package-F8C5B2C05755AEB735ED17E8C19970C1658EAD5915C1F0CBE7874A6D1318763A",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2025b-4+deb13u1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/tzdata@2025b-4+deb13u1"
+        }
+      ],
+      "supplier": "Organization: GNU Libc Maintainers <debian-glibc@lists.debian.org>"
+    },
+    {
+      "name": "libgdbm6t64",
+      "SPDXID": "SPDXRef-Package-C1C6503BD94D0969445DF3A75FE9F01EC0740490D2537AF64BCB0D132AB3C2D0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GFDL-NIV-1.3+, GPL-2, GPL-2+, GPL-3, GPL-3+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.24-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libgdbm6t64@1.24-2"
+        }
+      ],
+      "supplier": "Organization: Nicolas Mora <babelouest@debian.org>"
+    },
+    {
+      "name": "libnettle8t64",
+      "SPDXID": "SPDXRef-Package-00D36895E2F3087C60D4F4BFDC620A13530D62B2A96792A2EAAA7776B910A068",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Expat, GAP, GPL, GPL-2, GPL-2+, GPL-3+, LGPL, LGPL-2, LGPL-2+, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.10.1-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libnettle8t64@3.10.1-1"
+        }
+      ],
+      "supplier": "Organization: Magnus Holmgren <holmgren@debian.org>"
+    },
+    {
+      "name": "libxxhash0",
+      "SPDXID": "SPDXRef-Package-7389BD7A16DAE75B29DAF1DD461325C1E70706D229483CCCC443735AFF792ED3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, GPL-2, GPL-2+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "0.8.3-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libxxhash0@0.8.3-2"
+        }
+      ],
+      "supplier": "Organization: Josue Ortega <josue@debian.org>"
+    },
+    {
+      "name": "debconf",
+      "SPDXID": "SPDXRef-Package-F9E7AF1E091230F9B993628578495D49DDE9FF78A1A5E5291AE58466CE6CE58A",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.5.91",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/debconf@1.5.91"
+        }
+      ],
+      "supplier": "Organization: Debconf Developers <debconf-devel@lists.alioth.debian.org>"
+    },
+    {
+      "name": "base-files",
+      "SPDXID": "SPDXRef-Package-1DA82E902E2DE93C569BD691123268CCACD0CB4DDEBA344C7DC1F979EAF34009",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL, GPL-2+, verbatim",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "13.8+deb13u3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/base-files@13.8+deb13u3"
+        }
+      ],
+      "supplier": "Organization: Santiago Vila <sanvila@debian.org>"
+    },
+    {
+      "name": "libgmp10",
+      "SPDXID": "SPDXRef-Package-382EC7FCCA8131B2E1FF6CDDF349DC7F4590F2949F494018758A80893F9EDB9E",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, GPL-3, GPL-3+, LGPL-3, LGPL-3+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2:6.3.0+dfsg-3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libgmp10@2:6.3.0+dfsg-3"
+        }
+      ],
+      "supplier": "Organization: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>"
+    },
+    {
+      "name": "ca-certificates",
+      "SPDXID": "SPDXRef-Package-473EA76BF2AD854C76ADDA1B69B81DE677F553B842EB4CCA47D401BC0E5E2ACB",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, MPL-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "20250419",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/ca-certificates@20250419"
+        }
+      ],
+      "supplier": "Organization: Julien Cristau <jcristau@debian.org>"
+    },
+    {
+      "name": "diffutils",
+      "SPDXID": "SPDXRef-Package-58DDDD98D860E923C3BBE9CD8D1059ED1F99F80DC33254BA1FC22DDF01AE35FE",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "FSFAP, FSFULLR, GFDL-1.3, GFDL-NIV-1.3, GPL-2, GPL-2+, GPL-3, GPL-3+, LGPL-2, LGPL-2.0+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3.0+, X11, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:3.10-4",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/diffutils@1:3.10-4"
+        }
+      ],
+      "supplier": "Organization: Santiago Vila <sanvila@debian.org>"
+    },
+    {
+      "name": "util-linux",
+      "SPDXID": "SPDXRef-Package-BE7C371267E7FE1F101EEBDF8794F66764CE03B43A7F07B7C98AE4E831336223",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/util-linux@2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "libsmartcols1",
+      "SPDXID": "SPDXRef-Package-F9104CA632328FE514560E357400651962C9B58F39985B03CCE96BA21A8A61E2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libsmartcols1@2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "login",
+      "SPDXID": "SPDXRef-Package-60F7BEA5051C4E156F0DF6F7064E2FAEBA274BE770F95B27936D7086DA24CF21",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:4.16.0-2+really2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/login@1:4.16.0-2+really2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "libuuid1",
+      "SPDXID": "SPDXRef-Package-3A24D5E9D3B8DB65A3A4BD883B001F2E0AA5D53B8E7B0A5BFA88DED667759048",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libuuid1@2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "libncursesw6",
+      "SPDXID": "SPDXRef-Package-F2184BFA3ED01744E1E34E8D642AC0316ED9438185128F4F2E87CD9B9FBF1E83",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, MIT/X11, X11",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "6.5+20250216-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libncursesw6@6.5+20250216-2"
+        }
+      ],
+      "supplier": "Organization: Ncurses Maintainers <ncurses@packages.debian.org>"
+    },
+    {
+      "name": "coreutils",
+      "SPDXID": "SPDXRef-Package-FF5429B6269B667C778A8B92D3F1E02B8BD24EEC5227DF4E706EF91999A2E65C",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-4-clause-UC, FSFULLR, GFDL-1.3, GFDL-NIV-1.3, GPL-3, GPL-3+, ISC",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "9.7-3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/coreutils@9.7-3"
+        }
+      ],
+      "supplier": "Organization: Michael Stone <mstone@debian.org>"
+    },
+    {
+      "name": "libcap2",
+      "SPDXID": "SPDXRef-Package-E5052DA17D390F1FF253C69168D28A1B5691291B4AFEE2ADBB5863C1F7F07675",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, GPL-2, GPL-2+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:2.75-10+b3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libcap2@1:2.75-10+b3"
+        }
+      ],
+      "supplier": "Organization: Christian Kastner <ckk@debian.org>"
+    },
+    {
+      "name": "libaudit1",
+      "SPDXID": "SPDXRef-Package-52E9E643899B2AC87E1B0B3D2F05CBE5BA6C6554951348890E455EA126C8A562",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-1, GPL-2, LGPL-2.1",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:4.0.2-2+b2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libaudit1@1:4.0.2-2+b2"
+        }
+      ],
+      "supplier": "Organization: Laurent Bigonville <bigon@debian.org>"
+    },
+    {
+      "name": "perl-base",
+      "SPDXID": "SPDXRef-Package-3180D1F5F91A23E04A287BD1DD1931B9EF7FF54F11B3732FAC2D5A92B04D7F27",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Artistic, Artistic-2, Artistic-dist, BSD-3-clause, BSD-3-clause-GENERIC, BSD-3-clause-with-weird-numbering, BSD-4-clause-POWERDOG, BZIP, DONT-CHANGE-THE-GPL, Expat, FSFAP, GPL-1, GPL-1+, GPL-2, GPL-2+, GPL-3+-WITH-BISON-EXCEPTION, LGPL-2.1, REGCOMP, REGCOMP,, SDBM-PUBLIC-DOMAIN, TEXT-TABS, Unicode, ZLIB",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "5.40.1-6",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/perl-base@5.40.1-6"
+        }
+      ],
+      "supplier": "Organization: Niko Tyni <ntyni@debian.org>"
+    },
+    {
+      "name": "libblkid1",
+      "SPDXID": "SPDXRef-Package-255280259221E6F4446733D284DADF871F6C3A81704C5223105D89E8C109BB98",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libblkid1@2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "libdb5.3t64",
+      "SPDXID": "SPDXRef-Package-4D002C189E7E46C65DA592D601FE149454371E5CC5329D8B2A21EFE20C7B5117",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Artistic, BSD-3-clause, BSD-3-clause-fjord, GPL, GPL-3, MIT-old, Ms-PL, Sleepycat, TCL-like, X11, zlib",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "5.3.28+dfsg2-9",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libdb5.3t64@5.3.28+dfsg2-9"
+        }
+      ],
+      "supplier": "Organization: Debian QA Group <packages@qa.debian.org>"
+    },
+    {
+      "name": "libhogweed6t64",
+      "SPDXID": "SPDXRef-Package-B560446EB3F65C6BDDDC3D9F28B8DD73986B2182AB1C39F71977939CD0C90346",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Expat, GAP, GPL, GPL-2, GPL-2+, GPL-3+, LGPL, LGPL-2, LGPL-2+, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.10.1-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libhogweed6t64@3.10.1-1"
+        }
+      ],
+      "supplier": "Organization: Magnus Holmgren <holmgren@debian.org>"
+    },
+    {
+      "name": "liblzma5",
+      "SPDXID": "SPDXRef-Package-F9FA47530C017C8A3C20652051DA965165801587221355DBF5F5E074A2B70770",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "0BSD, FSFUL, FSFULLR, GPL-2, GPL-2+, GPL-3, GPL-3.0-or-later-WITH-Autoconf-exception-macro, LGPL-2.1, LGPL-2.1+, PD, PD-debian, noderivs, permissive-nowarranty",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "5.8.1-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/liblzma5@5.8.1-1"
+        }
+      ],
+      "supplier": "Organization: Sebastian Andrzej Siewior <sebastian@breakpoint.cc>"
+    },
+    {
+      "name": "libpam-modules",
+      "SPDXID": "SPDXRef-Package-5AC5030B9677AAADB0CD892C4E3E0932FF1D26047BA264C31DB057C6C923FA34",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, BSD-tcp_wrappers, Beerware, GPL-1, GPL-2, GPL-2+, GPL-3, GPL-3+, LGPL-2, LGPL-2+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.7.0-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libpam-modules@1.7.0-5"
+        }
+      ],
+      "supplier": "Organization: Sam Hartman <hartmans@debian.org>"
+    },
+    {
+      "name": "mawk",
+      "SPDXID": "SPDXRef-Package-AE7145A0717A6F2ED14330667F0B1F9BEF2B32A6E536303AD709FA5227AE24F6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "CC-BY-3.0, GPL-2, GPL-2.0-only, X11",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.3.4.20250131-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/mawk@1.3.4.20250131-1"
+        }
+      ],
+      "supplier": "Organization: Boyuan Yang <byang@debian.org>"
+    },
+    {
+      "name": "libsemanage-common",
+      "SPDXID": "SPDXRef-Package-F0F806FDC7A3D54B7FEF6331305B494EA8029B3C2E724DBD15E6DCAD08055FAF",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, LGPL-2.1, LGPL-2.1+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.8.1-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libsemanage-common@3.8.1-1"
+        }
+      ],
+      "supplier": "Organization: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>"
+    },
+    {
+      "name": "libcap-ng0",
+      "SPDXID": "SPDXRef-Package-91FA063AD2A3DD1AE7053AED46435071968DB85FEB7E37146F8F39EAA379A3D6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, GPL-3, LGPL-2.1, LGPL-2.1+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "0.8.5-4+b1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libcap-ng0@0.8.5-4+b1"
+        }
+      ],
+      "supplier": "Organization: Håvard F. Aasen <havard.f.aasen@pfft.no>"
+    },
+    {
+      "name": "init-system-helpers",
+      "SPDXID": "SPDXRef-Package-53DA57CA731DC720C73606946ECDEB5391AFB9042D35A502C5A680D7DE7BBECF",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, GPL-2, GPL-2+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.69~deb13u1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/init-system-helpers@1.69~deb13u1"
+        }
+      ],
+      "supplier": "Organization: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>"
+    },
+    {
+      "name": "ncurses-base",
+      "SPDXID": "SPDXRef-Package-548C794BA5D8C5285EA5D80D0423BCA93A99773962808BA589DA71A456B79AD6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, MIT/X11, X11",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "6.5+20250216-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/ncurses-base@6.5+20250216-2"
+        }
+      ],
+      "supplier": "Organization: Ncurses Maintainers <ncurses@packages.debian.org>"
+    },
+    {
+      "name": "ncurses-bin",
+      "SPDXID": "SPDXRef-Package-CCBC8560238071EFAD5A1D6A12055EFF90EA193FE4601F97BEFFA3961A4D53F8",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, MIT/X11, X11",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "6.5+20250216-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/ncurses-bin@6.5+20250216-2"
+        }
+      ],
+      "supplier": "Organization: Ncurses Maintainers <ncurses@packages.debian.org>"
+    },
+    {
+      "name": "libpam-modules-bin",
+      "SPDXID": "SPDXRef-Package-79C79FE1BB6F08854E082D208EBB618E791674D814A32BB64CBDBAD3C332B879",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, BSD-tcp_wrappers, Beerware, GPL-1, GPL-2, GPL-2+, GPL-3, GPL-3+, LGPL-2, LGPL-2+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.7.0-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libpam-modules-bin@1.7.0-5"
+        }
+      ],
+      "supplier": "Organization: Sam Hartman <hartmans@debian.org>"
+    },
+    {
+      "name": "netbase",
+      "SPDXID": "SPDXRef-Package-29D0394A47464614D805FCD212AB470A9AE9DE9ED4BB43301BD4D9986B31E30C",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "6.5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/netbase@6.5"
+        }
+      ],
+      "supplier": "Organization: Marco d'Itri <md@linux.it>"
+    },
+    {
+      "name": "debianutils",
+      "SPDXID": "SPDXRef-Package-0E578E4702C1A07F9931BDF4619A1492CB9190CC20E11F149BBC0509C333192E",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, SMAIL-GPL, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "5.23.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/debianutils@5.23.2"
+        }
+      ],
+      "supplier": "Organization: Ileana Dumitrescu <ileanadumitrescu95@gmail.com>"
+    },
+    {
+      "name": "libffi8",
+      "SPDXID": "SPDXRef-Package-F435AAAE8E210E5014FE27AD69C7EDF4EA1FF7F19F9A3A8B0332B0FB2A46CDC6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Expat, GPL, GPL-2+, GPL-3+, MPL-1.1, X11, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.4.8-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libffi8@3.4.8-2"
+        }
+      ],
+      "supplier": "Organization: Debian GCC Maintainers <debian-gcc@lists.debian.org>"
+    },
+    {
+      "name": "sqv",
+      "SPDXID": "SPDXRef-Package-9DD6D70E45BA0473EE914944E10E684946AE181F1D2B024B3E4063DCE50B14BF",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LGPL-2, LGPL-2.0-or-later",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.3.0-3+b2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/sqv@1.3.0-3+b2"
+        }
+      ],
+      "supplier": "Organization: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>"
+    },
+    {
+      "name": "libreadline8t64",
+      "SPDXID": "SPDXRef-Package-AB4DBEE0C5B243BE1DC0B4B4B0E6889DE58C16DA98236E9E85F1D7B6103641B3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GFDL, GFDL-NIV-1.3+, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC-no-attribution",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.2-6",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libreadline8t64@8.2-6"
+        }
+      ],
+      "supplier": "Organization: Matthias Klose <doko@debian.org>"
+    },
+    {
+      "name": "libsqlite3-0",
+      "SPDXID": "SPDXRef-Package-FEA258948BE2072493075801B46BE4F65B5DE7B957D3C2E094A70F3B820A424E",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.46.1-7",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libsqlite3-0@3.46.1-7"
+        }
+      ],
+      "supplier": "Organization: Laszlo Boszormenyi (GCS) <gcs@debian.org>"
+    },
+    {
+      "name": "libdebconfclient0",
+      "SPDXID": "SPDXRef-Package-BB46F2B26DD05971B1A5B63CEC81C5BDC97C56F13B0511BDAAE005A241568CEC",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-Clause, BSD-2-clause, GPL-2, GPL-2+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "0.280",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libdebconfclient0@0.280"
+        }
+      ],
+      "supplier": "Organization: Debian Install System Team <debian-boot@lists.debian.org>"
+    },
+    {
+      "name": "libbz2-1.0",
+      "SPDXID": "SPDXRef-Package-9186EED4E9F5D08432BE10D1BE70B3E60E70A9E345D327869CAC97EE4EC4C145",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-variant, GPL-2",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.0.8-6",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libbz2-1.0@1.0.8-6"
+        }
+      ],
+      "supplier": "Organization: Anibal Monsalve Salazar <anibal@debian.org>"
+    },
+    {
+      "name": "libsemanage2",
+      "SPDXID": "SPDXRef-Package-D224AAB9822485B37098AD870AF278AA21747B2CB95D5F11FA47A16F86A8474A",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, LGPL-2.1, LGPL-2.1+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.8.1-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libsemanage2@3.8.1-1"
+        }
+      ],
+      "supplier": "Organization: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>"
+    },
+    {
+      "name": "libstdc++6",
+      "SPDXID": "SPDXRef-Package-60D269EAB5F0A2444E4EC289D4280108D924D03EC4A23E719AA2BC8DC636BE45",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Artistic, GFDL-1.2, GPL, GPL-3, LGPL",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "14.2.0-19",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libstdc++6@14.2.0-19"
+        }
+      ],
+      "supplier": "Organization: Debian GCC Maintainers <debian-gcc@lists.debian.org>"
+    },
+    {
+      "name": "base-passwd",
+      "SPDXID": "SPDXRef-Package-A1B8604AE22E21EF8B997ED761274BA29E4E7E23FF55CA2B81AD6816382466E0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.6.7",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/base-passwd@3.6.7"
+        }
+      ],
+      "supplier": "Organization: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>"
+    },
+    {
+      "name": "libmd0",
+      "SPDXID": "SPDXRef-Package-165AC641E50E2EBAD08174825CC410F3F63FE226CB9A279AE056E7D581531F17",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-2-clause-NetBSD, BSD-3-clause, BSD-3-clause-Aaron-D-Gifford, Beerware, ISC, public-domain-md4, public-domain-md5, public-domain-sha1",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.1.0-2+b1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libmd0@1.1.0-2+b1"
+        }
+      ],
+      "supplier": "Organization: Guillem Jover <guillem@debian.org>"
+    },
+    {
+      "name": "libattr1",
+      "SPDXID": "SPDXRef-Package-CB9587492A3C46CB9C3DD962A53DACB43C34BE0AD208DA203433574579538FC3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, LGPL-2+, LGPL-2.1",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:2.5.2-3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libattr1@1:2.5.2-3"
+        }
+      ],
+      "supplier": "Organization: Guillem Jover <guillem@debian.org>"
+    },
+    {
+      "name": "openssl",
+      "SPDXID": "SPDXRef-Package-862846B80FEBF4F6B3F0AA9699CB5CDAA172E86B9EF53993EBF563B7ED529233",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0, Artistic, GPL-1, GPL-1+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.5.4-1~deb13u2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/openssl@3.5.4-1~deb13u2"
+        }
+      ],
+      "supplier": "Organization: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>"
+    },
+    {
+      "name": "login.defs",
+      "SPDXID": "SPDXRef-Package-E70784769877CA09A9EA88F6BF69E3032F5EE34B6973E218FD6470A4A1CED47D",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, GPL-1, GPL-2, GPL-2+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:4.17.4-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/login.defs@1:4.17.4-2"
+        }
+      ],
+      "supplier": "Organization: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>"
+    },
+    {
+      "name": "dash",
+      "SPDXID": "SPDXRef-Package-49D263094DA49D0C4858716E69FEBD641CC96E20B21DFF4EBA1E4B9EA37819D2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause, BSD-3-clause, GPL-2, GPL-2+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "0.5.12-12",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/dash@0.5.12-12"
+        }
+      ],
+      "supplier": "Organization: Andrej Shadura <andrewsh@debian.org>"
+    },
+    {
+      "name": "libpam-runtime",
+      "SPDXID": "SPDXRef-Package-69F2A8F8E2D2D8B1F7429041EA18B70FDA79FFAF2F2DA70C64E56B63536FDFBA",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, BSD-tcp_wrappers, Beerware, GPL-1, GPL-2, GPL-2+, GPL-3, GPL-3+, LGPL-2, LGPL-2+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.7.0-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libpam-runtime@1.7.0-5"
+        }
+      ],
+      "supplier": "Organization: Sam Hartman <hartmans@debian.org>"
+    },
+    {
+      "name": "openssl-provider-legacy",
+      "SPDXID": "SPDXRef-Package-45BD5F997066E2E711315472FD36C69D475E0DE5320C48116754C6462507967E",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0, Artistic, GPL-1, GPL-1+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.5.4-1~deb13u2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/openssl-provider-legacy@3.5.4-1~deb13u2"
+        }
+      ],
+      "supplier": "Organization: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>"
+    },
+    {
+      "name": "adduser",
+      "SPDXID": "SPDXRef-Package-FAE30047D944E0169313EA2C0CF0DE002FC4AB777F1229D7DC0305E64BBA9D7C",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.152",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/adduser@3.152"
+        }
+      ],
+      "supplier": "Organization: Debian Adduser Developers <adduser@packages.debian.org>"
+    },
+    {
+      "name": "libselinux1",
+      "SPDXID": "SPDXRef-Package-02258D9A54015CDF9405AF32D4C0FFD45D18E3DF11D54920212B2091C5E3CB21",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.8.1-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libselinux1@3.8.1-1"
+        }
+      ],
+      "supplier": "Organization: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>"
+    },
+    {
+      "name": "apt",
+      "SPDXID": "SPDXRef-Package-AC220A8BC73597D4D5DF15C811141FAC6FB8C92ACCF8ABBCB94A604D9CAC9D1C",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, Expat, GPL-2, GPL-2+, curl",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.0.3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/apt@3.0.3"
+        }
+      ],
+      "supplier": "Organization: APT Development Team <deity@lists.debian.org>"
+    },
+    {
+      "name": "libaudit-common",
+      "SPDXID": "SPDXRef-Package-CAA57711170D0665D346654CF43E7D32C5221903822D56BDF800B14E9A4803F1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-1, GPL-2, LGPL-2.1",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1:4.0.2-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libaudit-common@1:4.0.2-2"
+        }
+      ],
+      "supplier": "Organization: Laurent Bigonville <bigon@debian.org>"
+    },
+    {
+      "name": "gzip",
+      "SPDXID": "SPDXRef-Package-2E7A82BD7E3732FB4056D4B97A5EC10B9FBF4428001C2D5A71C8851E643482BA",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "FSF-manpages, GFDL-1.3+-no-invariant, GFDL-3, GPL-3, GPL-3+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.13-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/gzip@1.13-1"
+        }
+      ],
+      "supplier": "Organization: Milan Kupcevic <milan@debian.org>"
+    },
+    {
+      "name": "libseccomp2",
+      "SPDXID": "SPDXRef-Package-32020641BD1D7678991DAE56D1919EA0055D5326B53C14BDA750D8B8C053E1C3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LGPL-2.1",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.6.0-2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libseccomp2@2.6.0-2"
+        }
+      ],
+      "supplier": "Organization: Kees Cook <kees@debian.org>"
+    },
+    {
+      "name": "liblz4-1",
+      "SPDXID": "SPDXRef-Package-A13626D3AE4FBC6863E27C1B3A6F4C4040702A9A06A80733639EE0F1A130DC4F",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, GPL-2, GPL-2+",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.10.0-4",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/liblz4-1@1.10.0-4"
+        }
+      ],
+      "supplier": "Organization: Nobuhiro Iwamatsu <iwamatsu@debian.org>"
+    },
+    {
+      "name": "mount",
+      "SPDXID": "SPDXRef-Package-ED15C899B010F5C7D8D6E3DE132C7384F80D2BB105B31E5B9D71B12511350BE8",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/mount@2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "libapt-pkg7.0",
+      "SPDXID": "SPDXRef-Package-FD602FC33A0DD724C1B131B3468E760F7FBBEECF11EA9A505058CCFA43A79263",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, Expat, GPL-2, GPL-2+, curl",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.0.3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libapt-pkg7.0@3.0.3"
+        }
+      ],
+      "supplier": "Organization: APT Development Team <deity@lists.debian.org>"
+    },
+    {
+      "name": "libpcre2-8-0",
+      "SPDXID": "SPDXRef-Package-17CE960E99BBBA84F74664E313ED105BF0A044B614AA2BC5967A8584D82E0BBD",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-3-clause-Cambridge, X11, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "10.46-1~deb13u1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libpcre2-8-0@10.46-1~deb13u1"
+        }
+      ],
+      "supplier": "Organization: Matthew Vernon <matthew@debian.org>"
+    },
+    {
+      "name": "hostname",
+      "SPDXID": "SPDXRef-Package-8FA8F4C5ECDD3814E1D75DE77FC143BA3ECAEEA64213701153ECFB97DFF4F92C",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.25",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/hostname@3.25"
+        }
+      ],
+      "supplier": "Organization: Michael Meskes <meskes@debian.org>"
+    },
+    {
+      "name": "dpkg",
+      "SPDXID": "SPDXRef-Package-55F71F45BACD30C5F755DC674F93CA368D501728A291E51198BBD710FDE28EAE",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, public-domain-s-s-d",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.22.21",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/dpkg@1.22.21"
+        }
+      ],
+      "supplier": "Organization: Dpkg Developers <debian-dpkg@lists.debian.org>"
+    },
+    {
+      "name": "findutils",
+      "SPDXID": "SPDXRef-Package-0296AC2849E2375CD8600C75B971D2E5548D2B5732E737384E568E2DDAE61D5D",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-clause, FSFAP, FSFULLR, GFDL-1.3, GFDL-NIV-1.3+, GPL, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, X11, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "4.10.0-3",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/findutils@4.10.0-3"
+        }
+      ],
+      "supplier": "Organization: Andreas Metzler <ametzler@debian.org>"
+    },
+    {
+      "name": "liblastlog2-2",
+      "SPDXID": "SPDXRef-Package-4F22D172248D98866A7CEA933EBAD06A5DACFF791A82E6A157F431EF9C84FE3B",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/liblastlog2-2@2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "libsystemd0",
+      "SPDXID": "SPDXRef-Package-5B49EF8FFB2854349DDF49FBF8050B937532532033D3B2BCA1D4B8CD2BCC1C1F",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "CC0-1.0, Expat, GPL-2, GPL-2+, LGPL-2.1, LGPL-2.1+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "257.9-1~deb13u1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libsystemd0@257.9-1~deb13u1"
+        }
+      ],
+      "supplier": "Organization: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>"
+    },
+    {
+      "name": "libmount1",
+      "SPDXID": "SPDXRef-Package-04BD890D79A78FA15ECC33EF2319A2469DA98C915CD8DEA800964A67E5860EA6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause, BSD-4-clause, BSLA, Expat, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC, LGPL, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-3, LGPL-3+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-5",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libmount1@2.41-5"
+        }
+      ],
+      "supplier": "Organization: Chris Hofstaedtler <zeha@debian.org>"
+    },
+    {
+      "name": "libsepol2",
+      "SPDXID": "SPDXRef-Package-30789849908BFA90C6FB03E0F0BE784AC24FB30E05BC281FD51F1072D0DF58CA",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GPL-2, GPL-2+, LGPL-2.1, LGPL-2.1+, Zlib",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.8.1-1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libsepol2@3.8.1-1"
+        }
+      ],
+      "supplier": "Organization: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>"
+    },
+    {
+      "name": "libc6",
+      "SPDXID": "SPDXRef-Package-8C383535899D3334A467E09804AD4B44725530F5668BFFFC941897F65BB97F6E",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-2-clause, BSD-3-clause-Berkeley, BSD-3-clause-Carnegie, BSD-3-clause-Oracle, BSD-3-clause-WIDE, BSD-like-Spencer, BSL-1.0, CORE-MATH, Carnegie, DEC, FSFAP, GPL-2, GPL-2+, GPL-2+-with-link-exception, GPL-3, GPL-3+, IBM, ISC, Inner-Net, LGPL-2, LGPL-2+, LGPL-2.1, LGPL-2.1+, LGPL-2.1+-with-link-exception, LGPL-3, LGPL-3+, MIT-like-Lord, PCRE, SunPro, Unicode-DFS-2016, Univ-Coimbra, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.41-12+deb13u1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libc6@2.41-12+deb13u1"
+        }
+      ],
+      "supplier": "Organization: GNU Libc Maintainers <debian-glibc@lists.debian.org>"
+    },
+    {
+      "name": "libudev1",
+      "SPDXID": "SPDXRef-Package-8970F9B53C2064940E022F0899A141176C213CAA7E7AC6386FB380E69C3230A6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "CC0-1.0, Expat, GPL-2, GPL-2+, LGPL-2.1, LGPL-2.1+, public-domain",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "257.9-1~deb13u1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libudev1@257.9-1~deb13u1"
+        }
+      ],
+      "supplier": "Organization: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>"
+    },
+    {
+      "name": "bash",
+      "SPDXID": "SPDXRef-Package-B4C65ECC4CDAA3E321BF960A0B7B9BAF8860D455DCB459D3E594C7E6995D75F2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-4-clause-UC, GFDL-1.3, GFDL-NIV-1.3, GPL-2, GPL-2+, GPL-3, GPL-3+, Latex2e, MIT-like, permissive",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "5.2.37-2+b7",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/bash@5.2.37-2+b7"
+        }
+      ],
+      "supplier": "Organization: Matthias Klose <doko@debian.org>"
+    },
+    {
+      "name": "libgcc-s1",
+      "SPDXID": "SPDXRef-Package-4A47BF4F3E0B6D8608931EAC0A89E464EC20B7AD434F3EFDAB85318A9CE54799",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Artistic, GFDL-1.2, GPL, GPL-3, LGPL",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "14.2.0-19",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/libgcc-s1@14.2.0-19"
+        }
+      ],
+      "supplier": "Organization: Debian GCC Maintainers <debian-gcc@lists.debian.org>"
+    },
+    {
+      "name": "readline-common",
+      "SPDXID": "SPDXRef-Package-A2F73105ECB9A8D66F4D2EFA8D9C1517EEAFE16882F35DF0C914ED368CAEA1A8",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "GFDL, GFDL-NIV-1.3+, GPL-2, GPL-2+, GPL-3, GPL-3+, ISC-no-attribution",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.2-6",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:deb/debian/readline-common@8.2-6"
+        }
+      ],
+      "supplier": "Organization: Matthias Klose <doko@debian.org>"
+    },
+    {
+      "name": "my-project",
+      "SPDXID": "SPDXRef-RootPackage",
+      "downloadLocation": "NOASSERTION",
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+      },
+      "filesAnalyzed": true,
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoFromFiles": [
+        "NOASSERTION"
+      ],
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.0.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:swid/moriwaki/example.com/my-project@1.0.0?tag_id=4c4b50e7-e1c5-438e-9720-684649d84f58"
+        }
+      ],
+      "supplier": "Organization: moriwaki",
+      "hasFiles": []
+    }
+  ],
+  "externalDocumentRefs": [],
+  "relationships": [
+    {
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-RootPackage",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0296AC2849E2375CD8600C75B971D2E5548D2B5732E737384E568E2DDAE61D5D",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-BB46F2B26DD05971B1A5B63CEC81C5BDC97C56F13B0511BDAAE005A241568CEC",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-FEA258948BE2072493075801B46BE4F65B5DE7B957D3C2E094A70F3B820A424E",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-AB4DBEE0C5B243BE1DC0B4B4B0E6889DE58C16DA98236E9E85F1D7B6103641B3",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-9DD6D70E45BA0473EE914944E10E684946AE181F1D2B024B3E4063DCE50B14BF",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-F435AAAE8E210E5014FE27AD69C7EDF4EA1FF7F19F9A3A8B0332B0FB2A46CDC6",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0E578E4702C1A07F9931BDF4619A1492CB9190CC20E11F149BBC0509C333192E",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-29D0394A47464614D805FCD212AB470A9AE9DE9ED4BB43301BD4D9986B31E30C",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-79C79FE1BB6F08854E082D208EBB618E791674D814A32BB64CBDBAD3C332B879",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-548C794BA5D8C5285EA5D80D0423BCA93A99773962808BA589DA71A456B79AD6",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-A2F73105ECB9A8D66F4D2EFA8D9C1517EEAFE16882F35DF0C914ED368CAEA1A8",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-4A47BF4F3E0B6D8608931EAC0A89E464EC20B7AD434F3EFDAB85318A9CE54799",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B4C65ECC4CDAA3E321BF960A0B7B9BAF8860D455DCB459D3E594C7E6995D75F2",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-8970F9B53C2064940E022F0899A141176C213CAA7E7AC6386FB380E69C3230A6",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-ED15C899B010F5C7D8D6E3DE132C7384F80D2BB105B31E5B9D71B12511350BE8",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-69F2A8F8E2D2D8B1F7429041EA18B70FDA79FFAF2F2DA70C64E56B63536FDFBA",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-49D263094DA49D0C4858716E69FEBD641CC96E20B21DFF4EBA1E4B9EA37819D2",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-E70784769877CA09A9EA88F6BF69E3032F5EE34B6973E218FD6470A4A1CED47D",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-CCBC8560238071EFAD5A1D6A12055EFF90EA193FE4601F97BEFFA3961A4D53F8",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-91FA063AD2A3DD1AE7053AED46435071968DB85FEB7E37146F8F39EAA379A3D6",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-549B358588FB6A2DB909175287D9511C46536BFB6AF0F41F1CB78F2AE7820BB1",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-8C383535899D3334A467E09804AD4B44725530F5668BFFFC941897F65BB97F6E",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-30789849908BFA90C6FB03E0F0BE784AC24FB30E05BC281FD51F1072D0DF58CA",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-04BD890D79A78FA15ECC33EF2319A2469DA98C915CD8DEA800964A67E5860EA6",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-5B49EF8FFB2854349DDF49FBF8050B937532532033D3B2BCA1D4B8CD2BCC1C1F",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-4F22D172248D98866A7CEA933EBAD06A5DACFF791A82E6A157F431EF9C84FE3B",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-F8C5B2C05755AEB735ED17E8C19970C1658EAD5915C1F0CBE7874A6D1318763A",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-AA83FCCD785BCAED48456B073A69ABBABEAA8E79AA0F2FEBE7B6E5DB2472F7BD",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-260C1F81B194B7E3391AD91CE8A29A59E5023E84DE5380F337E9C31031CF8B86",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-9AE6D5E352E9352C3E0DF8EF65EDB67090254841EE12F334FDEE4229CC4A7376",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B8AA0890E665C8EFCBD6492A3B735731AE7E9692B3E060A95C77044B31E20B77",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B16AAF07B7E57F970A1BABFEB3880E649ED55E9469FADAE6F2B00F664D836B0F",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-862846B80FEBF4F6B3F0AA9699CB5CDAA172E86B9EF53993EBF563B7ED529233",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-CB9587492A3C46CB9C3DD962A53DACB43C34BE0AD208DA203433574579538FC3",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-165AC641E50E2EBAD08174825CC410F3F63FE226CB9A279AE056E7D581531F17",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-A1B8604AE22E21EF8B997ED761274BA29E4E7E23FF55CA2B81AD6816382466E0",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-60D269EAB5F0A2444E4EC289D4280108D924D03EC4A23E719AA2BC8DC636BE45",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-D224AAB9822485B37098AD870AF278AA21747B2CB95D5F11FA47A16F86A8474A",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-82687C0C0A2207CF9BA120B3D879046D3D418F592E4CCC58E7A348BED2723570",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-0BC9586E3E906D48506CC536DDAB43F0CC6398E1B2C8495BE137F3F0C315AC26",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-68A93350B780180BB4AFF135797DEE62E1A5EEF14D823EBDB628C317FDC41404",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-D5C8F7F1095DD42F309085EAEC18855315EF45A028598177B3A4B6821E56A3A0",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-982C4C37206BBB0BD70B674733130A63A60018275F2609A28E182C1A828677E5",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-55F71F45BACD30C5F755DC674F93CA368D501728A291E51198BBD710FDE28EAE",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-8FA8F4C5ECDD3814E1D75DE77FC143BA3ECAEEA64213701153ECFB97DFF4F92C",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-17CE960E99BBBA84F74664E313ED105BF0A044B614AA2BC5967A8584D82E0BBD",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-FD602FC33A0DD724C1B131B3468E760F7FBBEECF11EA9A505058CCFA43A79263",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-58DDDD98D860E923C3BBE9CD8D1059ED1F99F80DC33254BA1FC22DDF01AE35FE",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-473EA76BF2AD854C76ADDA1B69B81DE677F553B842EB4CCA47D401BC0E5E2ACB",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-382EC7FCCA8131B2E1FF6CDDF349DC7F4590F2949F494018758A80893F9EDB9E",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-1DA82E902E2DE93C569BD691123268CCACD0CB4DDEBA344C7DC1F979EAF34009",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-F9E7AF1E091230F9B993628578495D49DDE9FF78A1A5E5291AE58466CE6CE58A",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-7389BD7A16DAE75B29DAF1DD461325C1E70706D229483CCCC443735AFF792ED3",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-00D36895E2F3087C60D4F4BFDC620A13530D62B2A96792A2EAAA7776B910A068",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-AC220A8BC73597D4D5DF15C811141FAC6FB8C92ACCF8ABBCB94A604D9CAC9D1C",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-02258D9A54015CDF9405AF32D4C0FFD45D18E3DF11D54920212B2091C5E3CB21",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-FAE30047D944E0169313EA2C0CF0DE002FC4AB777F1229D7DC0305E64BBA9D7C",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-45BD5F997066E2E711315472FD36C69D475E0DE5320C48116754C6462507967E",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-C1C6503BD94D0969445DF3A75FE9F01EC0740490D2537AF64BCB0D132AB3C2D0",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-07470996E9901ED588DF779AB84433295989A9F59C05BB204424AA5C974F7253",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-1DA5C80F9C8AA74F4BA759164F1F5083BCE9727DB517E08C964EEF0287436877",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-00AAAEF9422A153D70383F2D11E02A03216F954F1DFA1F1396C6861384F53B44",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-F2485CE1B48B9867EDEE128F6633247A3B51677DE9113F46654C5A39FA886A5D",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-EC3778DA16094E4B22C726DA4C7AA91B488CE118BB0220A5EE96F12DCB98322F",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-8D6F4F9B75DD9A8FBD8A26A16ED2A40FD9E5867658FC9DEDD7CE3ECE0FA2B46F",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-9186EED4E9F5D08432BE10D1BE70B3E60E70A9E345D327869CAC97EE4EC4C145",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-53DA57CA731DC720C73606946ECDEB5391AFB9042D35A502C5A680D7DE7BBECF",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-F0F806FDC7A3D54B7FEF6331305B494EA8029B3C2E724DBD15E6DCAD08055FAF",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-AE7145A0717A6F2ED14330667F0B1F9BEF2B32A6E536303AD709FA5227AE24F6",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-5AC5030B9677AAADB0CD892C4E3E0932FF1D26047BA264C31DB057C6C923FA34",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-F9FA47530C017C8A3C20652051DA965165801587221355DBF5F5E074A2B70770",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B560446EB3F65C6BDDDC3D9F28B8DD73986B2182AB1C39F71977939CD0C90346",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-4D002C189E7E46C65DA592D601FE149454371E5CC5329D8B2A21EFE20C7B5117",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-255280259221E6F4446733D284DADF871F6C3A81704C5223105D89E8C109BB98",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-3180D1F5F91A23E04A287BD1DD1931B9EF7FF54F11B3732FAC2D5A92B04D7F27",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-52E9E643899B2AC87E1B0B3D2F05CBE5BA6C6554951348890E455EA126C8A562",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-A13626D3AE4FBC6863E27C1B3A6F4C4040702A9A06A80733639EE0F1A130DC4F",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-32020641BD1D7678991DAE56D1919EA0055D5326B53C14BDA750D8B8C053E1C3",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-2E7A82BD7E3732FB4056D4B97A5EC10B9FBF4428001C2D5A71C8851E643482BA",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-CAA57711170D0665D346654CF43E7D32C5221903822D56BDF800B14E9A4803F1",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-E5052DA17D390F1FF253C69168D28A1B5691291B4AFEE2ADBB5863C1F7F07675",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-FF5429B6269B667C778A8B92D3F1E02B8BD24EEC5227DF4E706EF91999A2E65C",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-F2184BFA3ED01744E1E34E8D642AC0316ED9438185128F4F2E87CD9B9FBF1E83",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-3A24D5E9D3B8DB65A3A4BD883B001F2E0AA5D53B8E7B0A5BFA88DED667759048",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-60F7BEA5051C4E156F0DF6F7064E2FAEBA274BE770F95B27936D7086DA24CF21",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-F9104CA632328FE514560E357400651962C9B58F39985B03CCE96BA21A8A61E2",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-BE7C371267E7FE1F101EEBDF8794F66764CE03B43A7F07B7C98AE4E831336223",
+      "spdxElementId": "SPDXRef-RootPackage"
+    }
+  ],
+  "spdxVersion": "SPDX-2.2",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "my-project 1.0.0",
+  "documentNamespace": "https://example.com/sbom/my-project/1.0.0/rvCnKDaDF0-sxriYSH__cQ",
+  "creationInfo": {
+    "created": "2026-03-11T16:58:41Z",
+    "creators": [
+      "Organization: moriwaki",
+      "Tool: Microsoft.SBOMTool-4.1.1"
+    ]
+  },
+  "documentDescribes": [
+    "SPDXRef-RootPackage"
+  ]
+}
